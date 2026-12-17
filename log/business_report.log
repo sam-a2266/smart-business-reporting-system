@@ -1,0 +1,84 @@
+2026-12-17 00:51:21 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 00:51:21 | INFO | Loaded file: karachi.xlsx
+2026-12-17 00:51:21 | INFO | Loaded file: lahore.xlsx
+2026-12-17 00:51:21 | INFO | Total records loaded: 9
+2026-12-17 00:51:23 | INFO | All reports generated successfully.
+2026-12-17 00:59:54 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 00:59:54 | INFO | Loaded file: karachi.xlsx
+2026-12-17 00:59:54 | INFO | Loaded file: lahore.xlsx
+2026-12-17 00:59:54 | INFO | Total records loaded: 9
+2026-12-17 00:59:55 | INFO | All reports generated successfully.
+2026-12-17 01:13:11 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 01:13:11 | INFO | Loaded file: karachi.xlsx
+2026-12-17 01:13:11 | INFO | Loaded file: lahore.xlsx
+2026-12-17 01:13:11 | INFO | Total records loaded: 9
+2026-12-17 01:13:12 | ERROR | Application failed.
+Traceback (most recent call last):
+  File "C:\Users\intel\beggining projects\smart-business-reporter\main.py", line 60, in main
+    generate_pdf_report(results, insights)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\src\pdf_report.py", line 312, in generate_pdf_report
+    document.build(story)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1322, in build
+    BaseDocTemplate.build(self,flowables, canvasmaker=canvasmaker)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1109, in build
+    self._endBuild()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1044, in _endBuild
+    if getattr(self,'_doSave',1): self.canv.save()
+                                  ~~~~~~~~~~~~~~^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\pdfgen\canvas.py", line 1302, in save
+    self._doc.SaveToFile(self._filename, self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\pdfbase\pdfdoc.py", line 208, in SaveToFile
+    f = open(filename, "wb")
+PermissionError: [Errno 13] Permission denied: 'reports\\business_report.pdf'
+2026-12-17 01:14:07 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 01:14:07 | INFO | Loaded file: karachi.xlsx
+2026-12-17 01:14:07 | INFO | Loaded file: lahore.xlsx
+2026-12-17 01:14:07 | INFO | Total records loaded: 9
+2026-12-17 01:14:08 | INFO | All reports generated successfully.
+2026-12-17 01:19:51 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 01:19:51 | INFO | Loaded file: karachi.xlsx
+2026-12-17 01:19:51 | INFO | Loaded file: lahore.xlsx
+2026-12-17 01:19:51 | INFO | Total records loaded: 9
+2026-12-17 01:19:52 | INFO | All reports generated successfully.
+2026-12-17 13:44:48 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 13:44:48 | INFO | Loaded file: karachi.xlsx
+2026-12-17 13:44:48 | INFO | Loaded file: lahore.xlsx
+2026-12-17 13:44:48 | INFO | Total records loaded: 9
+2026-12-17 13:44:51 | INFO | All reports generated successfully.
+2026-12-17 13:55:55 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 13:55:55 | INFO | Loaded file: karachi.xlsx
+2026-12-17 13:55:55 | INFO | Loaded file: lahore.xlsx
+2026-12-17 13:55:55 | INFO | Total records loaded: 9
+2026-12-17 13:56:00 | ERROR | Application failed.
+Traceback (most recent call last):
+  File "C:\Users\intel\beggining projects\smart-business-reporter\main.py", line 60, in main
+    generate_pdf_report(results, insights)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\src\pdf_report.py", line 522, in generate_pdf_report
+    document.build(story)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1322, in build
+    BaseDocTemplate.build(self,flowables, canvasmaker=canvasmaker)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1109, in build
+    self._endBuild()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\platypus\doctemplate.py", line 1044, in _endBuild
+    if getattr(self,'_doSave',1): self.canv.save()
+                                  ~~~~~~~~~~~~~~^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\pdfgen\canvas.py", line 1302, in save
+    self._doc.SaveToFile(self._filename, self)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\intel\beggining projects\smart-business-reporter\venv\Lib\site-packages\reportlab\pdfbase\pdfdoc.py", line 208, in SaveToFile
+    f = open(filename, "wb")
+PermissionError: [Errno 13] Permission denied: 'reports\\business_report.pdf'
+2026-12-17 14:12:16 | INFO | Loaded file: faisalabad.xlsx
+2026-12-17 14:12:16 | INFO | Loaded file: karachi.xlsx
+2026-12-17 14:12:16 | INFO | Loaded file: lahore.xlsx
+2026-12-17 14:12:16 | INFO | Total records loaded: 9
+2026-12-17 14:12:20 | INFO | All reports generated successfully.
